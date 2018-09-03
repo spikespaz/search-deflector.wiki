@@ -1,4 +1,4 @@
-### 0. Using the installer
+## 0. Using the installer
 
 * **Please remember to delete the old directory that contains files from previous versions if you are manually updating.**
 
@@ -15,13 +15,13 @@
 
 4. Once you get to the part where a command prompt window pops up, follow the detailed instructions below.
 
-### 1. Choosing a browser
+## 1. Choosing a browser
 
 In the below screenshot, I have selected option 2 for Firefox. Search Deflector will scan your registry for programs that are capable of handling URL protocols, and list them for you to choose. Just enter the number in square brackets next to the browser you want. Press Enter, and then Y to confirm your choice or N to repeat the last question.
 
 ![Setup Screenshot 1](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-0.png)
 
-### 2. Choosing a search engine
+## 2. Choosing a search engine
 
 Same as the browser, select the search engine you would like to use. If the search engine you want is missing, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add it to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt), then submit a pull request.
 
@@ -29,7 +29,7 @@ See [the next section](#3-using-a-custom-url) for details on the last option, "C
 
 ![Setup Screenshot 2](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-1.png)
 
-### 3. Using a custom URL
+## 3. Using a custom URL
 
 **If you chose the last option, "Custom URL", in the previous step, keep reading. Otherwise, skip to the next section.**
 
@@ -41,7 +41,7 @@ If you use this option, please create a [new issue](https://github.com/spikespaz
 
 ![Setup Screenshot 3](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-2.png)
 
-### 4. Finishing the setup
+## 4. Finishing the setup
 
 The setup is complete. Just press Enter to close the window. Make sure that the information listed is what you expected it to be. If it isn't, select all of the console output and paste it into a [new issue](https://github.com/spikespaz/search-deflector/issues/new) on GitHub. That is unintentional. If there was a crash before you get to this point, do the same.
 
