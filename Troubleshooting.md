@@ -6,5 +6,10 @@ If links are still opening in Edge and Bing after the setup process, try the fol
  
  - Uninstall and reinstall the latest update. Open `Settings` > `Apps` > `Apps & features`. Find `Search Deflector`, select it, and click `Uninstall`. Then go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the latest installer.
 
+### It still doesn't work!
+
+Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/issues) with as many details as possible. If the program crashed, you should get a message box with a button that will redirect you to the issues page with most of the important information filled out. Just add a title, and maybe include the text that you searched for.
+
+If you don't think a new issue would be very helpful, or if you need help setting it up, you can email me at support@spikespaz.com. I don't bite.
 
 *Some of these tips were borrowed from [Edge Deflector](https://github.com/da2x/EdgeDeflector/wiki/Troubleshooting)'s Wiki.*
