@@ -14,3 +14,7 @@ To compile for release, add `all` and `clean`.
 - `./build.sh all clean`
 
 You need `rcedit.exe` on your system `PATH` variable to add the icon to the executable. Get that from https://github.com/electron/rcedit.
+
+To build the installer, use [Inno Setup](http://www.jrsoftware.org/isinfo.php). Install it, you don't need anything other than the basic installation, and right click `installer.iss` in the repository root. Select `Compile` in the context menu. This will use the files in the form of `<tag>-<branch>`, where `<tag>` is the version number and `<branch>` is probably `master`.
+
+For example, building version 0.2.1's installer would require running `./build.sh all clean`, then right-clicking `installer.iss` and then selecting `Compile`. The Inno Setup will take the executables and dependencies from `build/0.2.1-master` and compile to `build/SearchDeflector-Installer.exe`.
