@@ -1,4 +1,12 @@
-If links are still opening in Edge and Bing after the setup process, try the following steps to fix it.
+**If Windows blocked you from installing**, it is because I am not a verified developer and I didn't sign the installer with my certificate. I can't afford a certificate at this time.
+
+ - To bypass this warning, there is colored text under "Windows protected your PC" that says `More info`. Click that, and at the bottom a button appears that says `Run anyway`.
+
+The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has ~~0/66 detections~~. *Update: There are some false-positives on the newer versions.*
+
+If you're really extra paranoid, build and compile the application yourself.
+
+**If links are still opening in Edge and Bing after the setup process**, try the following steps to fix it.
 
  - Update to the latest version. Open the start menu, find `Search Deflector` in the apps list, expand the folder, and run `Force Update`.
 
