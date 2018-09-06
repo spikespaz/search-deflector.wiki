@@ -19,17 +19,34 @@
 
 In the below screenshot, I have selected option 2 for Firefox. Search Deflector will scan your registry for programs that are capable of handling URL protocols, and list them for you to choose. Just enter the number in square brackets next to the browser you want. Press Enter, and then Y to confirm your choice or N to repeat the last question.
 
+Sometimes the browser you want isn't listed in the setup screen. If this is the case, continue to [the next section](#2-using-a-custom-browser-path)
+
 ![Setup Screenshot 1](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-0.png)
 
-## 2. Choosing a search engine
+## 2. Using a custom browser path
+
+**If your browser wasn't listed, you still have a chance to use it. If this isn't a problem for you, skip this step.**
+
+1. To use a custom browser, select the last option in the list that says "Custom Path".
+2. Press the windows key, and type the name of your browser.
+3. Right click the app result, and select "Open file location". 
+4. This will open the start menu folder with the shortcut to the browser highlighted. Right click the highlighted shortcut, and select "Open file location" again.
+5. This will open the location of the browser executable. Copy the path on the top of the file explorer window.
+6. Paste the path in the setup command prompt, and add the name of the browser executable to the end of it.
+   * For example, the path for my Firefox installation is `C:\Program Files\Firefox Nightly`.
+   * The full path of the browser executable would be `C:\Program Files\Firefox Nightly\firefox.exe`. This is what needs to be entered into the setup.
+
+![Setup Screenshot 4](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-4.png)
+
+## 3. Choosing a search engine
 
 Same as the browser, select the search engine you would like to use. If the search engine you want is missing, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add it to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt), then submit a pull request.
 
-See [the next section](#3-using-a-custom-url) for details on the last option, "Custom URL".
+See [the next section](#4-using-a-custom-url) for details on the last option, "Custom URL".
 
 ![Setup Screenshot 2](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-1.png)
 
-## 3. Using a custom URL
+## 4. Using a custom URL
 
 **If you chose the last option, "Custom URL", in the previous step, keep reading. Otherwise, skip to the next section.**
 
@@ -41,7 +58,7 @@ If you use this option, please create a [new issue](https://github.com/spikespaz
 
 ![Setup Screenshot 3](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-2.png)
 
-## 4. Finishing the setup
+## 5. Finishing the setup
 
 The setup is complete. Just press Enter to close the window. Make sure that the information listed is what you expected it to be. If it isn't, select all of the console output and paste it into a [new issue](https://github.com/spikespaz/search-deflector/issues/new) on GitHub. That is unintentional. If there was a crash before you get to this point, do the same.
 
