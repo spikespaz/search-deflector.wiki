@@ -9,7 +9,8 @@
 2. Run the installer executable.
    * I didn't sign the executable, so you will get a warning saying "Windows protected your PC".
    * Click the small text that says "More info", then the button "Run anyway".
-   * If you are concerned about this warning, it is because I haven't verifiied the installer's "authenticity". IF you want to, you can see the source code yourself, it isn't malicious.
+   * If you are concerned about this warning, it is because I haven't verifiied the installer's "authenticity".
+   * If you want to, you can see the source code yourself to prove that it isn't malicious. See the Troubleshooting page for more information.
 
 3. Follow the prompts that the installer gives you. Agree to the license, and read the information on the second page.
 
@@ -19,7 +20,7 @@
 
 In the below screenshot, I have selected option 2 for Firefox. Search Deflector will scan your registry for programs that are capable of handling URL protocols, and list them for you to choose. Just enter the number in square brackets next to the browser you want. Press Enter, and then Y to confirm your choice or N to repeat the last question.
 
-Sometimes the browser you want isn't listed in the setup screen. If this is the case, continue to [the next section](#2-using-a-custom-browser-path)
+Sometimes the browser you want isn't listed in the setup screen. If this is the case, continue to [the next section](#2-using-a-custom-browser-path).
 
 ![Setup Screenshot 1](screenshots/setup-0.png)
 
@@ -50,9 +51,9 @@ See [the next section](#4-using-a-custom-url) for details on the last option, "C
 
 **If you chose the last option, "Custom URL", in the previous step, keep reading. Otherwise, skip to the next section.**
 
-Here, you can enter a custom URL to use as a search engine. It must include the string `{{query}}`, which will be replaced with your search URI component. Please do not enter the `https://` protocol part of the URL, it will be ignored. See [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt) for examples on the format.
+Here, you can enter a custom URL to use as a search engine. It must include the string `{{query}}`, which will be replaced with your search query encoded as a URI component. Please do not enter the `https://` protocol part of the URL, it will be ignored. See [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt) for examples on the format.
 
-The program will then check the validity of your input by sending a GET request to the URL. If it succeeds and returns 200, you can move forward.
+The program will then check the validity of your input by sending a domain lookup to your DNS. If the DNS server responds negatively, you are asked again for valid input.
 
 If you use this option, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add your search engine to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt), then submit a pull request.
 
@@ -64,6 +65,6 @@ The setup is complete. Just press Enter to close the window. Make sure that the 
 
 **As of version [0.1.0](https://github.com/spikespaz/releases/tag/0.1.0), if an error occurs you will recieve a message box that has two buttons. If you click "Yes", it will redirect you to the GitHub issues page with all of the crash information filled out for you. You just need to set a title.**
 
-When reporting errors, include as much detail as you can. Tell me what happened before the crash, if you have any idea why the crash might have happened.
+When reporting errors, include as much detail as you can. Tell me what happened before the crash, if you have any idea why the crash might have happened. **Also check for duplicate issues (open and closed) before sugmitting a new one!**
 
 ![Setup Screenshot 3](screenshots/setup-3.png)

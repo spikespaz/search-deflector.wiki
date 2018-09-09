@@ -12,15 +12,15 @@ If you're really extra paranoid, build and compile the application yourself.
 
 If links are still opening in Edge and Bing after the setup process, try the following steps to fix it.
 
- - Update to the latest version. Open the start menu, find `Search Deflector` in the apps list, expand the folder, and run `Force Update`.
+ - Update to the latest version. Open the start menu, find `Search Deflector` in the apps list, expand the folder, and run `Force Update`. This will download the latest installer with the latest bug fixes (if available) and run it.
 
- - Change the default protocol handler. Open `Settings` > `Apps` > `Default apps` > `Choose default apps by protocol`. Scroll down to `MICROSOFT-EDGE`, click the Edge or plus icon next to it. Select `launcher.exe`.
+ - Change the default protocol handler in Windows settings. Open `Settings` > `Apps` > `Default apps` > `Choose default apps by protocol`. Scroll down to `MICROSOFT-EDGE`, click the Edge (or plus icon) to the right of it. Select `launcher.exe`.
 
  - Uninstall and reinstall the latest update. Open `Settings` > `Apps` > `Apps & features`. Find `Search Deflector`, select it, and click `Uninstall`. Then go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the latest installer.
 
 ## Still using Bing in the Search UI?
 
-**If it looks like the below screenshot, it is working fine.** I can't change the user interface for search results on Windows, it will still show Bing results in there. However, if you click one of the results, it will open in your browser, not Edge.
+**If it looks like the below screenshot, it is working fine.** I can't change the user interface for search results on Windows, it will still show Bing results in there. However, if you click one of the results, it will open in your browser, not Edge, as expected.
 
 This is the best I can do because the use of Bing is hardcoded into the operating system.
 
@@ -28,7 +28,9 @@ This is the best I can do because the use of Bing is hardcoded into the operatin
 
 ## Help, it still doesn't work!
 
-Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/issues) with as many details as possible. If the program crashed, you should get a message box with a button that will redirect you to the issues page with most of the important information filled out. Just add a title, and maybe include the text that you searched for.
+Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/issues) with as many details as possible. If the program crashed, you should get a message box with a button that will redirect you to the issues page with most of the important information filled out. Just add a title, and maybe include the text that you searched for or the URL that you selected.
+
+**Remember to check for duplicates (open and closed issues) before submitting a bug report or support request!**
 
 If you don't think a new issue would be very helpful, or if you need help setting it up, you can email me at support@spikespaz.com. I don't bite.
 
