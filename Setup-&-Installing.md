@@ -21,7 +21,7 @@ In the below screenshot, I have selected option 2 for Firefox. Search Deflector 
 
 Sometimes the browser you want isn't listed in the setup screen. If this is the case, continue to [the next section](#2-using-a-custom-browser-path)
 
-![Setup Screenshot 1](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-0.png)
+![Setup Screenshot 1](screenshots/setup-0.png)
 
 ## 2. Using a custom browser path
 
@@ -29,14 +29,14 @@ Sometimes the browser you want isn't listed in the setup screen. If this is the 
 
 1. To use a custom browser, select the last option in the list that says "Custom Path".
 2. Press the windows key, and type the name of your browser.
-3. Right click the app result, and select "Open file location". 
+3. Right click the app result, and select "Open file location".
 4. This will open the start menu folder with the shortcut to the browser highlighted. Right click the highlighted shortcut, and select "Open file location" again.
 5. This will open the location of the browser executable. Copy the path on the top of the file explorer window.
 6. Paste the path in the setup command prompt, and add the name of the browser executable to the end of it.
    * For example, the path for my Firefox installation is `C:\Program Files\Firefox Nightly`.
    * The full path of the browser executable would be `C:\Program Files\Firefox Nightly\firefox.exe`. This is what needs to be entered into the setup.
 
-![Setup Screenshot 4](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-4.png)
+![Setup Screenshot 4](screenshots/setup-4.png)
 
 ## 3. Choosing a search engine
 
@@ -44,7 +44,7 @@ Same as the browser, select the search engine you would like to use. If the sear
 
 See [the next section](#4-using-a-custom-url) for details on the last option, "Custom URL".
 
-![Setup Screenshot 2](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-1.png)
+![Setup Screenshot 2](screenshots/setup-1.png)
 
 ## 4. Using a custom URL
 
@@ -56,7 +56,7 @@ The program will then check the validity of your input by sending a GET request 
 
 If you use this option, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add your search engine to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt), then submit a pull request.
 
-![Setup Screenshot 3](https://raw.githubusercontent.com/spikespaz/search-deflector/master/screenshots/setup-2.png)
+![Setup Screenshot 3](screenshots/setup-2.png)
 
 ## 5. Finishing the setup
 
