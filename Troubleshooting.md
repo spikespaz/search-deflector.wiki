@@ -18,6 +18,14 @@ If links are still opening in Edge and Bing after the setup process, try the fol
 
  - Uninstall and reinstall the latest update. Open `Settings` > `Apps` > `Apps & features`. Find `Search Deflector`, select it, and click `Uninstall`. Then go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the latest installer.
 
+## Still using Bing in the Search UI?
+
+**If it looks like the below screenshot, it is working fine.** I can't change the user interface for search results on Windows, it will still show Bing results in there. However, if you click one of the results, it will open in your browser, not Edge.
+
+This is the best I can do because the use of Bing is hardcoded into the operating system.
+
+![Search Screenshot 0](screenshots/search-0.png)
+
 ## Help, it still doesn't work!
 
 Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/issues) with as many details as possible. If the program crashed, you should get a message box with a button that will redirect you to the issues page with most of the important information filled out. Just add a title, and maybe include the text that you searched for.
