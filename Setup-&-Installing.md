@@ -65,3 +65,5 @@ The setup is complete. Just press Enter to close the window. Make sure that the 
 **As of version [0.1.0](https://github.com/spikespaz/releases/tag/0.1.0), if an error occurs you will recieve a message box that has two buttons. If you click "Yes", it will redirect you to the GitHub issues page with all of the crash information filled out for you. You just need to set a title.**
 
 When reporting errors, include as much detail as you can. Tell me what happened before the crash, if you have any idea why the crash might have happened.
+
+![Setup Screenshot 3](screenshots/setup-3.png)
