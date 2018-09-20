@@ -31,8 +31,8 @@ Sometimes the browser you want isn't listed in the setup screen. If this is the 
 2. Press the windows key, and type the name of your browser.
 3. Right click the app result, and select "Open file location".
 4. This will open the start menu folder with the shortcut to the browser highlighted. Right click the highlighted shortcut, and select "Open file location" again.
-5. This will open the location of the browser executable. Copy the path on the top of the file explorer window.
-6. Paste the path in the setup command prompt, and add the name of the browser executable to the end of it.
+5. In the directory that is opened, hold Shift and right-click the highlighted executable. Select "Copy as path".
+6. Paste the path in the setup command prompt and press Enter.
    * For example, the path for my Firefox installation is `C:\Program Files\Firefox Nightly`.
    * The full path of the browser executable would be `C:\Program Files\Firefox Nightly\firefox.exe`. This is what needs to be entered into the setup.
 
