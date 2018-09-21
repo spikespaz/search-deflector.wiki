@@ -9,6 +9,10 @@ The build script can also compile one module at a time, but only one.
 - `./build.sh updater`
 - `./build.sh deflector`
 
+Additionally, `copy` will move license information and external libraries to the build path.
+
+- `./build.sh copy`
+
 To compile for release, add `all` and `clean`.
 
 - `./build.sh all clean`
