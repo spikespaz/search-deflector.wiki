@@ -1,4 +1,4 @@
-## Windows blocked me from installing!
+## Installer blocked by Windows
 
 If Windows blocked you from installing, it is because I am not a verified developer and I didn't sign the installer with my certificate. I can't afford a certificate at this time.
 
@@ -8,7 +8,7 @@ The program is not malicious. You can look at the source code and see that for y
 
 If you're really extra paranoid, build and compile the application yourself.
 
-## Why does it still open Edge?
+## Search results still open in Edge
 
 If links are still opening in Edge and Bing after the setup process, try the following steps to fix it.
 
@@ -16,11 +16,11 @@ If links are still opening in Edge and Bing after the setup process, try the fol
 
  - Change the default protocol handler in Windows settings. Open `Settings` > `Apps` > `Default apps` > `Choose default apps by protocol`. Scroll down to `MICROSOFT-EDGE`, click the Edge (or plus icon) to the right of it. Select `launcher.exe`.
 
-## Opening links in Internet Explorer?
+## Opening links in Internet Explorer
 
  - Open Microsoft Edge, click on the ellipses menu (`...`) in the upper right-hand corner. Go to `Settings` > `Advanced settings`. Scroll down and toggle off "Optimize taskbar web search results for screen readers".
 
-## Still using Bing in the Search UI?
+## Still using Bing in the Search UI
 
 **If it looks like the below screenshot, it is working fine.** I can't change the user interface for search results on Windows, it will still show Bing results in there. However, if you click one of the results, it will open in your browser, not Edge, as expected.
 
@@ -28,7 +28,7 @@ This is the best I can do because the use of Bing is hardcoded into the operatin
 
 ![Search Screenshot 0](screenshots/search-0.png)
 
-## Try a fresh install.
+## Fresh & clean reinstall
 
  1. Uninstall and reinstall the latest update. Open `Settings` > `Apps` > `Apps & features`. Find `Search Deflector`, select it, and click `Uninstall`.
 
@@ -36,7 +36,7 @@ This is the best I can do because the use of Bing is hardcoded into the operatin
 
  3. Go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the latest installer, and reinstall the program.
 
-## Help, it still doesn't work!
+## More support / contact
 
 Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/issues) with as many details as possible. If the program crashed, you should get a message box with a button that will redirect you to the issues page with most of the important information filled out. Just add a title, and maybe include the text that you searched for or the URL that you selected.
 
