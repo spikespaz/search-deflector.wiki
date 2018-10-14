@@ -4,7 +4,7 @@ If Windows blocked you from installing, it is because I am not a verified develo
 
  - To bypass this warning, there is colored text under "Windows protected your PC" that says `More info`. Click that, and at the bottom a button appears that says `Run anyway`.
 
-The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has ~~0/66 detections~~. *Update: There are some false-positives on the newer versions.*
+The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has [2/66 detections](https://goo.gl/DTYG1Z). *One of them is McAffee.*
 
 If you're really extra paranoid, build and compile the application yourself.
 
@@ -32,7 +32,7 @@ This is the best I can do because the use of Bing is hardcoded into the operatin
 
  1. Uninstall and reinstall the latest update. Open `Settings` > `Apps` > `Apps & features`. Find `Search Deflector`, select it, and click `Uninstall`.
 
- 2. Open [this link](https://raw.githubusercontent.com/wiki/spikespaz/search-deflector/SearchDeflector-Clean.reg) and save the text to your desktop as `SearchDeflector-Clean.reg`. Double click it to prompt UAC, and apply the changes to your registry. This will remove all residual registry entries left by the installer (if any).
+ 2. Open [this link](SearchDeflector-Clean.bat) and save the text to your desktop. Right click it, and select "Run as administrator". A command prompt window should flash on screen for a split second.
 
  3. Go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the latest installer, and reinstall the program.
 
