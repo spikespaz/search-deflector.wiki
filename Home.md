@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="https://github.com/spikespaz/search-deflector/raw/master/icons/title.png" alt="Search Deflector"/>
-</h1>
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/icons/title.png)
 
 **Welcome to the Search Deflector Wiki.** This home page serves as a table of contents for other pages and sections.
 
