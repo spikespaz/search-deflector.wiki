@@ -1,6 +1,15 @@
+## The start menu shortcut
+
+You may reconfigure Search Deflector at any time with the shortcuts that are added to your start menu.
+
+For the classic version (executable installer), the shortcut will be named "Configure" under the "Search Deflector" group folder.
+If you used the user installer (not selecting the "Register for all users" option), you can run the Configure shortcut without administrator privileges. Otherwise, the program needs to write to `HKEY_LOCAL_MACHONE`, so elevation is required.
+
+For the Microsoft Store version, there is a shortcut simply named "Search Deflector". This never requires elevation.
+
 ## 0. Using the installer
 
-* **Please remember to delete the old directory that contains files from previous versions if you are manually updating.**
+**Please remember to delete the old directory that contains files from previous versions if you are manually updating.**
 
 1. Click [here](https://spikespaz.com/tools/repo-dl/?user=spikespaz&repo=search-deflector&file=SearchDeflector-Installer.exe) to download the latest installer executable.
    * Alternatively, go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the installer executable named `SearchDeflector-Installer.exe`.
@@ -13,7 +22,7 @@
 
 3. Follow the prompts that the installer gives you. Agree to the license, and read the information on the second page.
 
-4. Once you get to the part where a command prompt window pops up, follow the detailed instructions below.
+4. The installer will automatically start the configuration tool, so just go to the sections below.
 
 ## 1. Choosing a browser
 

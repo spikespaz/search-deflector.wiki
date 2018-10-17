@@ -1,18 +1,21 @@
-## Build Requirements
+## Build requirements
 
  - LDC2 (DMD >= v2.80) - https://github.com/ldc-developers/ldc/releases
  - Python 3.7 - https://www.python.org/downloads/windows/
- - Microsoft Visual Studio Build Tools - https://visualstudio.microsoft.com/downloads/#vs-2017
+ - Visual Studio Build Tools - https://visualstudio.microsoft.com/downloads/#vs-2017
  - ISCC (Inno Setup 5 Compiler) - http://www.jrsoftware.org/isdl.php
  - rcedit - https://github.com/electron/rcedit/releases
 
 You must have the following on your system path:
 `ldc2.exe`, `python.exe` or `py.exe` (Python Launcher), `iscc.exe`, and `rcedit.exe`.
 
+You will additionally need `makeappx.exe` if you plan to build the store version.
+That is distributed with the VS Build Tools, but is not on your path by default.
+The easiest way to use it is to run this script from the "Developer Command Prompt for VS 2017".
+
 Wherever you have the VS Build Tools installed I'm sure is fine, LDC2 is pretty good about finding it.
 
-
-## Directory Structure
+## Directory structure
 
 By default, you are expected to have the repository cloned and the `source`,
 `installer`, `icons`, and `libs` folders exactly where they are.
@@ -41,24 +44,27 @@ build
     ├── license.txt
 ```
 
-## Build Script Information
+## Build script information
 
 For testing, using the `-mode debug` option is recommended. It's faster to compile, and it
 generates debug files (`*.pdb`) to make stack traces a little easier to understand.
 You can remove these later with `python build.py -clean`.
 
-For release, use `-mode release`. This will compile the installer to `dist/`.
+For release, use `-mode release`. This will compile the installer to `build/dist`.
 
-The `-mode store` option isn't implimented yet, but it will eventually generate a package
-for the Microsoft Store.
+The `-mode store` option copies icons, executables, and adds informationn to the manifst file
+in `pack/appxmanifest.xml`. This output will be in `build/store`.
+
+Note that the `-installer` flag creates all of the files, but does not add the correct version number.
+The default release mode is `debug`, so the version number will be `0.0.0.0`.
 
 For more expansive documentation, see the
 [source](https://github.com/spikespaz/search-deflector/blob/master/build.py)
 of the build script. The `-help` argument should get you started though.
 
 ```
-$ ./build.py -h
-usage: build.py [-h] [-a] [-s] [-u] [-d] [-i] [-c] [-cp]
+$ python build.py -h
+usage: build.py [-h] [-a] [-s] [-u] [-d] [-i] [-p] [-c] [-cp]
                 [-m {r,release,s,store,d,debug}]
                 [-sources [<path> [<path> ...]]] [-imports <path>]
                 [-out <path>] [-v]
@@ -72,6 +78,7 @@ optional arguments:
   -u, -updater          build updater binary
   -d, -deflector        build deflector binary
   -i, -installer        build installer executable
+  -p, -package          build app package
   -c, -clean            remove object and debug files
   -cp, -copy            copy libraries and imports
   -m {r,release,s,store,d,debug}, -mode {r,release,s,store,d,debug}
