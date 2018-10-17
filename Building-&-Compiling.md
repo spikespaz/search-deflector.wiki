@@ -9,16 +9,14 @@
 You must have the following on your system path:
 `ldc2.exe`, `python.exe` or `py.exe` (Python Launcher), `iscc.exe`, and `rcedit.exe`.
 
-You will additionally need `makeappx.exe` if you plan to build the store version.
-That is distributed with the VS Build Tools, but is not on your path by default.
+You will additionally need `makeappx.exe` if you plan to build the store version. That is distributed with the VS Build Tools, but is not on your path by default.
 The easiest way to use it is to run this script from the "Developer Command Prompt for VS 2017".
 
 Wherever you have the VS Build Tools installed I'm sure is fine, LDC2 is pretty good about finding it.
 
 ## Directory structure
 
-By default, you are expected to have the repository cloned and the `source`,
-`installer`, `icons`, and `libs` folders exactly where they are.
+By default, you are expected to have the repository cloned and the `source`, `installer`, `icons`, and `libs` folders exactly where they are.
 If you move them however, you can specify the new path with the `-sources` flag.
 
 **Example:** `python build.py -m r -sources "mypath/source" "myotherpath/icons"`
@@ -46,21 +44,17 @@ build
 
 ## Build script information
 
-For testing, using the `-mode debug` option is recommended. It's faster to compile, and it
-generates debug files (`*.pdb`) to make stack traces a little easier to understand.
+For testing, using the `-mode debug` option is recommended. It's faster to compile, and it generates debug files (`*.pdb`) to make stack traces a little easier to understand.
 You can remove these later with `python build.py -clean`.
 
 For release, use `-mode release`. This will compile the installer to `build/dist`.
 
-The `-mode store` option copies icons, executables, and adds informationn to the manifst file
-in `pack/appxmanifest.xml`. This output will be in `build/store`.
+The `-mode store` option copies icons, executables, and adds informationn to the manifst file in `pack/appxmanifest.xml`. This output will be in `build/store`.
 
 Note that the `-installer` flag creates all of the files, but does not add the correct version number.
-The default release mode is `debug`, so the version number will be `0.0.0.0`.
+The default release mode is `debug`, so the version number will be `0.0.0.0`. Use `-m s` for that.
 
-For more expansive documentation, see the
-[source](https://github.com/spikespaz/search-deflector/blob/master/build.py)
-of the build script. The `-help` argument should get you started though.
+For more expansive documentation, see the [source](https://github.com/spikespaz/search-deflector/blob/master/build.py) of the build script. The `-help` argument should get you started though.
 
 ```
 $ python build.py -h
@@ -90,7 +84,5 @@ optional arguments:
   -v, -verbose          show log output
 ```
 
-Note that if you're using the debug mode, your registry will not be set up properly to handle
-the `microsoft-edge` protocol. You can either do it manually by looking
-[here](https://github.com/spikespaz/search-deflector/blob/0.3.0/installer/installer.iss#L70-L104)
-or run the installer once and set the install location to `build/bins`.
+Note that if you're using the debug mode, your registry will not be set up properly to handle the `microsoft-edge` protocol.
+You can either do it manually by looking [here](https://github.com/spikespaz/search-deflector/blob/0.3.0/installer/installer.iss#L70-L104), or run the installer once and set the install location to `build/bins`. Then rebuild with your changes.
