@@ -68,4 +68,4 @@ optional arguments:
 ```
 
 Note that if you're testing the executables in `build/dist`, your registry will not be set up properly to handle the `microsoft-edge` protocol.
-You can either do it manually by looking [here](https://github.com/spikespaz/search-deflector/blob/0.3.0/installer/installer.iss#L70-L104), or run the installer once and set the install location to `build/bins`. Then rebuild with your changes.
+You can either do it manually by looking [here](https://github.com/spikespaz/search-deflector/blob/0.3.1/installer/installer.iss#L123-L240), or run the installer once and set the install location to `build/bins`. Then rebuild with your changes.
