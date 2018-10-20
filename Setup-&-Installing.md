@@ -3,7 +3,7 @@
 You may reconfigure Search Deflector at any time with the shortcuts that are added to your start menu.
 
 For the classic version (executable installer), the shortcut will be named "Configure" under the "Search Deflector" group folder.
-If you used the user installer (not selecting the "Register for all users" option), you can run the Configure shortcut without administrator privileges. Otherwise, the program needs to write to `HKEY_LOCAL_MACHONE`, so elevation is required.
+If you used the user installer (not selecting the "Register for all users" option), you can run the Configure shortcut without administrator privileges. Otherwise, the program needs to write to `HKEY_LOCAL_MACHINE`, so elevation is required.
 
 For the Microsoft Store version, there is a shortcut simply named "Search Deflector". This never requires elevation.
 
@@ -21,6 +21,8 @@ For the Microsoft Store version, there is a shortcut simply named "Search Deflec
    * If you want to, you can see the source code yourself to prove that it isn't malicious. See the Troubleshooting page for more information.
 
 3. Follow the prompts that the installer gives you. Agree to the license, and read the information on the second page.
+   * When you get to the "Select Additional Tasks" page, you will see an option labeled "Register for all users". If you select this option, Search Deflector will be usable for all users on your machine. If you do not select it, you will need to run the installer for every user that wishes to use the software.
+   * Note that regardless of this option, your configuration will not be shared. The deflector options are stored in `HKEY_CURRENT_USER`, so each user will need to run the Configuration tool (found in the start menu folder "Search Deflector"). The default options are your system default browser and Google.
 
 4. The installer will automatically start the configuration tool, so just go to the sections below.
 
