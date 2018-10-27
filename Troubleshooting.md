@@ -10,6 +10,20 @@ The program is not malicious. You can look at the source code and see that for y
 
 If you're really extra paranoid, build and compile the application yourself.
 
+## Blocked by antivirus
+
+**See [the above section](#installer-blocked-by-windows) as well.**
+
+Users have reported that this program is blocked or quarantined by their antivirus software. These are false-positives.
+
+This program is completely safe. You can view the [source code](https://github.com/spikespaz/search-deflector/tree/master/source), and even compile it yourself. If you want to compile the program yourself, see the [Building & Compiling](https://github.com/spikespaz/search-deflector/wiki/Building-&-Compiling) page of the wiki for a guide.
+
+Warnings like below are safe to be ignored, but you may want to go into your antivirus software and add the program's executables to your exclusion list.
+
+![Antivirus Screenshot 0](screenshots/antivirus-0.png)
+
+Lastly, you should know that the only antivirus software you need is Windows Defender. It is very good at its job, and usually it won't register false-positives like this.
+
 ## Search results still open in Edge
 
 If links are still opening in Edge and Bing after the setup process, try the following steps to fix it.

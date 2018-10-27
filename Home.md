@@ -16,6 +16,7 @@
    - [Build script information](https://github.com/spikespaz/search-deflector/wiki/Building-&-Compiling#build-script-information)
  - [**Troubleshooting**](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting)
    - [Installer blocked by Windows](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#installer-blocked-by-windows)
+   - [Blocked by antivirus](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#blocked-by-antivirus)
    - [Search results still open in Edge](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge)
    - [Opening links in Internet Explorer](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer)
    - [Still using Bing in Search UI](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer)
