@@ -1,3 +1,5 @@
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+
 ## Build requirements
 
  - LDC2 (DMD >= v2.80) - https://github.com/ldc-developers/ldc/releases

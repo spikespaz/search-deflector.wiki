@@ -1,3 +1,5 @@
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+
 ## Installer blocked by Windows
 
 If Windows blocked you from installing, it is because I am not a verified developer and I didn't sign the installer with my certificate. I can't afford a certificate at this time.

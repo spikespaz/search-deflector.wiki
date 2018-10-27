@@ -1,3 +1,5 @@
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+
 ## Search Deflector Privacy Policy
 
 **This project collects no data.**

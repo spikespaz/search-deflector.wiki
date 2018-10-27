@@ -1,4 +1,4 @@
-# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.png)
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
 
 **Welcome to the Search Deflector Wiki.** This home page serves as a table of contents for other pages and sections.
 

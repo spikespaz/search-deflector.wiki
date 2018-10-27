@@ -1,3 +1,5 @@
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+
 ## The start menu shortcut
 
 You may reconfigure Search Deflector at any time with the shortcuts that are added to your start menu.
