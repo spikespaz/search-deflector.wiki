@@ -19,7 +19,7 @@
    - [Blocked by antivirus](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#blocked-by-antivirus)
    - [Search results still open in Edge](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge)
    - [Opening links in Internet Explorer](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer)
-   - [Still using Bing in Search UI](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer)
+   - [Still using Bing in Search UI](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#still-using-bing-in-the-search-ui)
    - [Fresh & clean install](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall)
    - [More support / contact](https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact)
 - [**Privacy Policy**](https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy)
