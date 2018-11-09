@@ -1,6 +1,8 @@
 # ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
 
-**Welcome to the Search Deflector Wiki.** This home page serves as a table of contents for other pages and sections.
+**Welcome to the Search Deflector Wiki!**
+
+This home page serves as a table of contents for other pages and sections.
 
  - [**Setup & Installing**][100]
    - [The start menu shortcut][101]
@@ -22,6 +24,10 @@
    - [Still using Bing in Search UI][305]
    - [Fresh & clean install][306]
    - [More support / contact][307]
+- [**Press Kit & Branding**][500]
+  - [Usage][501]
+  - [Information][502]
+  - [Colors][503]
 - [**Privacy Policy**][400]
 
 [100]: https://github.com/spikespaz/search-deflector/wiki/Setup-&-Installing
@@ -51,3 +57,8 @@
 [307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
 
 [400]: https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy
+
+[500]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
+[501]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#usage
+[502]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#information
+[503]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#colors
