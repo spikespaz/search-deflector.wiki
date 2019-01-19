@@ -24,11 +24,11 @@ This home page serves as a table of contents for other pages and sections.
    - [Still using Bing in Search UI][305]
    - [Fresh & clean install][306]
    - [More support / contact][307]
-- [**Press Kit & Branding**][500]
-  - [Usage][501]
-  - [Information][502]
-  - [Colors][503]
-- [**Privacy Policy**][400]
+- [**Press Kit & Branding**][400]
+  - [Usage][401]
+  - [Information][402]
+  - [Colors][403]
+- [**Privacy Policy**][500]
 
 [100]: https://github.com/spikespaz/search-deflector/wiki/Setup-&-Installing
 
@@ -56,9 +56,10 @@ This home page serves as a table of contents for other pages and sections.
 [306]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall
 [307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
 
-[400]: https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy
+[400]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
 
-[500]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
-[501]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#usage
-[502]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#information
-[503]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#colors
+[401]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#usage
+[402]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#information
+[403]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding#colors
+
+[500]: https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy
