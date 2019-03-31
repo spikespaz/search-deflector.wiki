@@ -11,7 +11,7 @@
 
 **If you find this software useful and would like to show your appreciation, please consider making a small donation!**
 
-[![Donate](https://spikespaz.com/assets/donate_button_1x.png)](https://spikespaz.com/donate)
+[![Donate](https://spikespaz.com/images/donate/donate.png)](https://spikespaz.com/donate)
 
 [0]: https://github.com/spikespaz/search-deflector/wiki
 [100]: https://github.com/spikespaz/search-deflector/wiki/Setup-&-Installing
