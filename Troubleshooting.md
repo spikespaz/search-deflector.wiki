@@ -10,6 +10,23 @@ The program is not malicious. You can look at the source code and see that for y
 
 If you're really extra paranoid, build and compile the application yourself.
 
+## Installer crashes with "Out of system resources" error
+
+Some users are experiencing issues with the installer. There is a workaround for this until the root cause can be determined.
+
+If you are affected by this bug, please leave a comment on [this issue](https://github.com/spikespaz/search-deflector/issues/48).
+
+![Debugging Screenshot 0][10]
+
+To get around this issue, download an older version's installer, 0.3.6 should work. Download that [here](https://github.com/spikespaz/search-deflector/releases/tag/0.3.6).
+
+Complete the installation with that version as per normal, but when the setup terminal opens, close it and do not configure it. After installing, force an update.
+You can do that by opening your start menu, clicking on a letter header, and selecting "S". There should be a folder named Search deflector in the list, expand it and open "Force Update".
+
+Once the command prompt window closes, go to the same start menu folder as before and run the "Configure" shortcut this time. Make sure the first line reads with the latest version number.
+
+Proceed with the setup normally.
+
 ## Blocked by antivirus
 
 **See [the above section](#installer-blocked-by-windows) as well.**
@@ -20,7 +37,7 @@ This program is completely safe. You can view the [source code](https://github.c
 
 Warnings like below are safe to be ignored, but you may want to go into your antivirus software and add the program's executables to your exclusion list.
 
-![Antivirus Screenshot 0](screenshots/antivirus-0.png)
+![Antivirus Screenshot 0][11]
 
 Lastly, you should know that the only antivirus software you need is Windows Defender. It is very good at its job, and usually it won't register false-positives like this.
 
@@ -61,3 +78,6 @@ Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/iss
 If you don't think a new issue would be very helpful, or if you need help setting it up, you can email me at support@spikespaz.com. I don't bite.
 
 *Some of these tips were borrowed from [Edge Deflector](https://github.com/da2x/EdgeDeflector/wiki/Troubleshooting)'s Wiki.*
+
+[10]: screenshots/debugging-1.png
+[11]: screenshots/debugging-0.png
