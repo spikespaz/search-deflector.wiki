@@ -6,7 +6,7 @@ If Windows blocked you from installing, it is because I am not a verified develo
 
  - To bypass this warning, there is colored text under "Windows protected your PC" that says `More info`. Click that, and at the bottom a button appears that says `Run anyway`.
 
-The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has [2/66 detections](https://goo.gl/DTYG1Z). *One of them is McAffee.*
+The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has [2/70 detections](https://www.virustotal.com/#/file/e440322f96440134560715a002660bc12e7002559d5007a8ae9e50f5afdfd2a6/detection). *One of them is McAffee.*
 
 If you're really extra paranoid, build and compile the application yourself.
 
