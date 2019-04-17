@@ -18,12 +18,13 @@ This home page serves as a table of contents for other pages and sections.
    - [Build script information][203]
  - [**Troubleshooting**][300]
    - [Installer blocked by Windows][301]
-   - [Blocked by antivirus][302]
-   - [Search results still open in Edge][303]
-   - [Opening links in Internet Explorer][304]
-   - [Still using Bing in Search UI][305]
-   - [Fresh & clean install][306]
-   - [More support / contact][307]
+   - [Installer crashes with "Out of system resources" error][302]
+   - [Blocked by antivirus][303]
+   - [Search results still open in Edge][304]
+   - [Opening links in Internet Explorer][305]
+   - [Still using Bing in Search UI][306]
+   - [Fresh & clean install][307]
+   - [More support / contact][308]
 - [**Press Kit & Branding**][400]
   - [Usage][401]
   - [Information][402]
@@ -49,12 +50,13 @@ This home page serves as a table of contents for other pages and sections.
 [300]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting
 
 [301]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#installer-blocked-by-windows
-[302]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#blocked-by-antivirus
-[303]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge
-[304]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer
-[305]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#still-using-bing-in-the-search-ui
-[306]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall
-[307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
+[302]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#installer-crashes-with-out-of-system-resources-error
+[303]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#blocked-by-antivirus
+[304]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge
+[305]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer
+[306]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#still-using-bing-in-the-search-ui
+[307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall
+[308]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
 
 [400]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
 
