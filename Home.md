@@ -20,11 +20,12 @@ This home page serves as a table of contents for other pages and sections.
    - [Installer blocked by Windows][301]
    - [Installer crashes with "Out of system resources" error][302]
    - [Blocked by antivirus][303]
-   - [Search results still open in Edge][304]
-   - [Opening links in Internet Explorer][305]
-   - [Still using Bing in Search UI][306]
-   - [Fresh & clean install][307]
-   - [More support / contact][308]
+   - [Missing DLL files][304]
+   - [Search results still open in Edge][305]
+   - [Opening links in Internet Explorer][306]
+   - [Still using Bing in Search UI][307]
+   - [Fresh & clean install][308]
+   - [More support / contact][309]
 - [**Press Kit & Branding**][400]
   - [Usage][401]
   - [Information][402]
@@ -52,11 +53,12 @@ This home page serves as a table of contents for other pages and sections.
 [301]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#installer-blocked-by-windows
 [302]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#installer-crashes-with-out-of-system-resources-error
 [303]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#blocked-by-antivirus
-[304]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge
-[305]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer
-[306]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#still-using-bing-in-the-search-ui
-[307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall
-[308]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
+[304]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#missing-dll-files
+[305]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#search-results-still-open-in-edge
+[306]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#opening-links-in-internet-explorer
+[307]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#still-using-bing-in-the-search-ui
+[308]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#fresh--clean-reinstall
+[309]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting#more-support--contact
 
 [400]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
 
