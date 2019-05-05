@@ -94,6 +94,6 @@ If you don't think a new issue would be very helpful, or if you need help settin
 
 *Some of these tips were borrowed from [Edge Deflector](https://github.com/da2x/EdgeDeflector/wiki/Troubleshooting)'s Wiki.*
 
-[10]: screenshots/debugging-1.png
-[11]: screenshots/debugging-0.png
+[10]: screenshots/debugging-0.png
+[11]: screenshots/debugging-1.png
 [12]: screenshots/debugging-2.png
