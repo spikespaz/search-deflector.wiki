@@ -6,7 +6,7 @@ If Windows blocked you from installing, it is because I am not a verified develo
 
  - To bypass this warning, there is colored text under "Windows protected your PC" that says `More info`. Click that, and at the bottom a button appears that says `Run anyway`.
 
-The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has [2/66 detections](https://goo.gl/DTYG1Z). *One of them is McAffee.*
+The program is not malicious. You can look at the source code and see that for yourself. If you still don't trust it, drop the executable into [VirusTotal](https://www.virustotal.com). VirusTotal has [2/70 detections](https://www.virustotal.com/#/file/e440322f96440134560715a002660bc12e7002559d5007a8ae9e50f5afdfd2a6/detection). *One of them is McAffee.*
 
 If you're really extra paranoid, build and compile the application yourself.
 
@@ -37,9 +37,24 @@ This program is completely safe. You can view the [source code](https://github.c
 
 Warnings like below are safe to be ignored, but you may want to go into your antivirus software and add the program's executables to your exclusion list.
 
-![Antivirus Screenshot 0][11]
+![Debugging Screenshot 1][11]
 
 Lastly, you should know that the only antivirus software you need is Windows Defender. It is very good at its job, and usually it won't register false-positives like this.
+
+## Missing DLL files
+
+Some users have experienced issues during the post-install setup of Search Deflector.
+
+A dialog box titled "System Error" claims that it could not find `vcruntime140.dll` (or another file).
+
+![Debugging Screenshot 2][12]
+
+This error can usually be fixed by installing the latest supported Visual C++ Redistributable from Microsoft.
+
+Before reporting any errors about missing DLL files, please try downloading and installing the latest 32-bit (x86) redistributable linked on [this page](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). Your system may need a reboot afterwards.
+
+If you're using the free version from GitHub, find `Search Deflector` in your start menu apps list, expand the folder, and run `Configure`, or reinstall the program.
+If using the store version, just press the Windows key, search for "Search Deflector", and run the first selected shortcut.
 
 ## Search results still open in Edge
 
@@ -79,5 +94,6 @@ If you don't think a new issue would be very helpful, or if you need help settin
 
 *Some of these tips were borrowed from [Edge Deflector](https://github.com/da2x/EdgeDeflector/wiki/Troubleshooting)'s Wiki.*
 
-[10]: screenshots/debugging-1.png
-[11]: screenshots/debugging-0.png
+[10]: screenshots/debugging-0.png
+[11]: screenshots/debugging-1.png
+[12]: screenshots/debugging-2.png
