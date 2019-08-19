@@ -1,4 +1,4 @@
-# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/release/assets/title.svg)
 
 ## The start menu shortcut
 
@@ -53,7 +53,7 @@ Sometimes the browser you want isn't listed in the setup screen. If this is the 
 
 ## 3. Choosing a search engine
 
-Same as the browser, select the search engine you would like to use. If the search engine you want is missing, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add it to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/libs/engines.txt), then submit a pull request.
+Same as the browser, select the search engine you would like to use. If the search engine you want is missing, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add it to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/release/libs/engines.txt), then submit a pull request.
 
 See [the next section](#4-using-a-custom-url) for details on the last option, "Custom URL".
 
@@ -63,11 +63,11 @@ See [the next section](#4-using-a-custom-url) for details on the last option, "C
 
 **If you chose the last option, "Custom URL", in the previous step, keep reading. Otherwise, skip to the next section.**
 
-Here, you can enter a custom URL to use as a search engine. It must include the string `{{query}}`, which will be replaced with your search query encoded as a URI component. Please do not enter the `https://` protocol part of the URL, it will be ignored. See [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt) for examples on the format.
+Here, you can enter a custom URL to use as a search engine. It must include the string `{{query}}`, which will be replaced with your search query encoded as a URI component. Please do not enter the `https://` protocol part of the URL, it will be ignored. See [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/release/engines.txt) for examples on the format.
 
 The program will then check the validity of your input by sending a domain lookup to your DNS. If the DNS server responds negatively, you are asked again for valid input.
 
-If you use this option, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add your search engine to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/master/engines.txt), then submit a pull request.
+If you use this option, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add your search engine to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/release/engines.txt), then submit a pull request.
 
 ![Setup Screenshot 3](screenshots/setup-2.png)
 

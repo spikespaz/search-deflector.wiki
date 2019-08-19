@@ -1,4 +1,4 @@
-# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/release/assets/title.svg)
 
 ## Build requirements
 
@@ -46,7 +46,7 @@ For release, use `--mode classic`. This will compile the installer to `build/dis
 
 The `--mode store` option copies icons, executables, and adds information to the manifest file in `pack/appxmanifest.xml`, and builds the (`*.appx`) package. This output will be in `build/store`, the package will be in `build/dist`.
 
-For more expansive documentation, see the [source](https://github.com/spikespaz/search-deflector/blob/master/build.py) of the build script. The `--help` argument should get you started though.
+For more expansive documentation, see the [source](https://github.com/spikespaz/search-deflector/blob/release/build.py) of the build script. The `--help` argument should get you started though.
 
 ```
 $ python build.py -h

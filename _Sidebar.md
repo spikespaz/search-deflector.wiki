@@ -13,7 +13,7 @@
 
 [![Donate](https://spikespaz.com/images/donate/donate.png)][10]
 
-[![Microsoft Store](https://github.com/spikespaz/search-deflector/raw/master/assets/store.png)][20]
+[![Microsoft Store](https://github.com/spikespaz/search-deflector/raw/release/assets/store.png)][20]
 
 [0]: https://github.com/spikespaz/search-deflector/wiki
 [100]: https://github.com/spikespaz/search-deflector/wiki/Setup-&-Installing

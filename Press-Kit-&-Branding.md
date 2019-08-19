@@ -1,4 +1,4 @@
-# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/master/assets/title.svg)
+# ![Search Deflector](https://github.com/spikespaz/search-deflector/raw/release/assets/title.svg)
 
 ## Usage
 
