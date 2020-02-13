@@ -1,12 +1,14 @@
-If you are seeing this message, you have either poked around the wiki, or you've made at least 10 searches with the free version Search Deflector.
+## Please read this and consider donating!
 
-This software is and always will be free, at no reduced functionality. I make this software in my free time as a hobby, and would greatly appreciate any monetary contributions, of any size, that you could make. **If you have a GitHub account, please consider starring this repository!**
+**I am running out of time to make software because I require some form of income.** Development has slowed and feature requests for this project and others have been put on the back-burner.
+
+If all of the users of this software donated even one US dollar, I would have to work significantly less time at a "real job" and be more available to make great software. The smallest amount makes a huge difference.
+
+I make this software in my free time as a hobby, and would greatly appreciate any monetary contributions, of any size, that you could make. This software is and always will be free, at no reduced functionality. If you cannot or do not wish to contribute monetarily, please **consider making a GitHub account and starring this repository to promote its visibility.**
 
 **If you have some change to spare and would like to give back, you can buy the software on the [Microsoft Store][10] or [donate via PayPal][20].**
 
-You will only see this message once per device, and once you close it, you will not be nagged again.
-
-Thanks!
+Thank you for your consideration!
 
 [10]: https://www.microsoft.com/store/productId/9P8ZJJ80RZ2K
 [20]: https://spikespaz.com/donate
