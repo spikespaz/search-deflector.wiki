@@ -90,7 +90,7 @@ Please submit a GitHub [issue](https://github.com/spikespaz/search-deflector/iss
 
 **Remember to check for duplicates (open and closed issues) before submitting a bug report or support request!**
 
-If you don't think a new issue would be very helpful, or if you need help setting it up, you can email me at support@spikespaz.com. I don't bite.
+If you don't think a new issue would be very helpful, or if you need help setting it up, you can email me at support@birkett.dev. I don't bite.
 
 *Some of these tips were borrowed from [Edge Deflector](https://github.com/da2x/EdgeDeflector/wiki/Troubleshooting)'s Wiki.*
 

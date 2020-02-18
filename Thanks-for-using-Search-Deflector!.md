@@ -9,4 +9,4 @@ You will only see this message once per device, and once you close it, you will 
 Thanks!
 
 [10]: https://www.microsoft.com/store/productId/9P8ZJJ80RZ2K
-[20]: https://spikespaz.com/donate
+[20]: https://birkett.dev/donate

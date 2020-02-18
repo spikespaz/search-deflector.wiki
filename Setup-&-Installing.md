@@ -13,7 +13,7 @@ For the Microsoft Store version, there is a shortcut simply named "Search Deflec
 
 **Please remember to delete the old directory that contains files from previous versions if you are manually updating.**
 
-1. Click [here](https://spikespaz.com/tools/repo-dl/?user=spikespaz&repo=search-deflector&file=SearchDeflector-Installer.exe) to download the latest installer executable.
+1. Click [here](https://birkett.dev/tools/repo-dl/?user=spikespaz&repo=search-deflector&file=SearchDeflector-Installer.exe) to download the latest installer executable.
    * Alternatively, go to the [releases page](https://github.com/spikespaz/search-deflector/releases) and download the installer executable named `SearchDeflector-Installer.exe`.
 
 2. Run the installer executable.

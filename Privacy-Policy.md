@@ -8,4 +8,4 @@ All information this software has access to remains on your local computer.
 
 ---
 
-If you have any questions, please email support@spikespaz.com.
+If you have any questions, please email support@birkett.dev.
