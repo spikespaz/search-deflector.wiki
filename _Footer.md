@@ -1,4 +1,4 @@
-Copyright &copy; 2018 Jacob Birkett.
+Copyright &copy; 2020 Jacob Birkett.
 
 **Search Deflector** is open source under the [MIT License](https://github.com/spikespaz/search-deflector/blob/release/LICENSE).
 
