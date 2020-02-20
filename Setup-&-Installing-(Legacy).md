@@ -34,7 +34,7 @@ In the below screenshot, I have selected option 2 for Firefox. Search Deflector 
 
 Sometimes the browser you want isn't listed in the setup screen. If this is the case, continue to [the next section](#2-using-a-custom-browser-path).
 
-![Setup Screenshot 1](screenshots/setup-0.png)
+![Setup Screenshot 1](screenshots/legacy/setup-0.png)
 
 ## 2. Using a custom browser path
 
@@ -49,7 +49,7 @@ Sometimes the browser you want isn't listed in the setup screen. If this is the 
    * For example, the path for my Firefox installation is `C:\Program Files\Firefox Nightly`.
    * The full path of the browser executable would be `C:\Program Files\Firefox Nightly\firefox.exe`. This is what needs to be entered into the setup.
 
-![Setup Screenshot 4](screenshots/setup-4.png)
+![Setup Screenshot 4](screenshots/legacy/setup-4.png)
 
 ## 3. Choosing a search engine
 
@@ -57,7 +57,7 @@ Same as the browser, select the search engine you would like to use. If the sear
 
 See [the next section](#4-using-a-custom-url) for details on the last option, "Custom URL".
 
-![Setup Screenshot 2](screenshots/setup-1.png)
+![Setup Screenshot 2](screenshots/legacy/setup-1.png)
 
 ## 4. Using a custom URL
 
@@ -69,7 +69,7 @@ The program will then check the validity of your input by sending a domain looku
 
 If you use this option, please create a [new issue](https://github.com/spikespaz/search-deflector/issues/new) and request that it be added, or fork the repository and add your search engine to [`engines.txt`](https://github.com/spikespaz/search-deflector/blob/release/engines.txt), then submit a pull request.
 
-![Setup Screenshot 3](screenshots/setup-2.png)
+![Setup Screenshot 3](screenshots/legacy/setup-2.png)
 
 ## 5. Finishing the setup
 
@@ -79,4 +79,4 @@ The setup is complete. Just press Enter to close the window. Make sure that the 
 
 When reporting errors, include as much detail as you can. Tell me what happened before the crash, if you have any idea why the crash might have happened. **Also check for duplicate issues (open and closed) before sugmitting a new one!**
 
-![Setup Screenshot 3](screenshots/setup-3.png)
+![Setup Screenshot 3](screenshots/legacy/setup-3.png)
