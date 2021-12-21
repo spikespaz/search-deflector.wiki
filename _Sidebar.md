@@ -1,11 +1,10 @@
 ## Pages
 
  - [Table of Contents][0]
- - [Setup & Installing][100]
- - [Building & Compiling][200]
- - [Troubleshooting][300]
- - [Press Kit & Branding][400]
- - [Privacy Policy][500]
+ - [Building & Compiling][100]
+ - [Troubleshooting][200]
+ - [Press Kit & Branding][300]
+ - [Privacy Policy][400]
 
 ---
 
@@ -16,11 +15,10 @@
 [![Microsoft Store](https://github.com/spikespaz/search-deflector/raw/release/assets/store.png)][20]
 
 [0]: https://github.com/spikespaz/search-deflector/wiki
-[100]: https://github.com/spikespaz/search-deflector/wiki/Setup-&-Installing
-[200]: https://github.com/spikespaz/search-deflector/wiki/Building-&-Compiling
-[300]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting
-[400]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
-[500]: https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy
+[100]: https://github.com/spikespaz/search-deflector/wiki/Building-&-Compiling
+[200]: https://github.com/spikespaz/search-deflector/wiki/Troubleshooting
+[300]: https://github.com/spikespaz/search-deflector/wiki/Press-Kit-&-Branding
+[400]: https://github.com/spikespaz/search-deflector/wiki/Privacy-Policy
 
 [10]: https://birkett.dev/donate
 [20]: https://www.microsoft.com/store/productId/9P8ZJJ80RZ2K
